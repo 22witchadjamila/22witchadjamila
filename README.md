@@ -1,143 +1,431 @@
-# 👩🏾‍💻 Witcha Francisco — WIL Digital Portfolio
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-🎓 Final-Year ICT Diploma Student | Application Development @ CPUT  
-🌍 Cape Town, South Africa  
-🔗 [LinkedIn](http://www.linkedin.com/in/witcha-francisco-0b1902352) &nbsp;|&nbsp; [GitHub](https://github.com/22witchadjamila) &nbsp;|&nbsp; [Email](mailto:222894822@mycput.ac.za)
+<!--                    W I T C H A   F R A N C I S C O             -->
 
----
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-## 🎯 Career Objective
+<div align="center">
 
-I am a final-year ICT Diploma student seeking a **Work-Integrated Learning (WIL) internship** to further develop my technical and professional skills in a real-world environment.
+# W I T C H A   F R A N C I S C O
 
-My objectives are to:
-- Gain practical industry experience in software development  
-- Apply my knowledge of Java, backend systems, and databases  
-- Develop as a problem-solver and team contributor  
-- Continue growing towards becoming a professional software engineer  
+### `APPLICATION DEVELOPER` · `SOFTWARE ENGINEERING` · `AI`
 
----
+<p>
+  <a href="https://github.com/22witchadjamila">
+    <img src="https://img.shields.io/badge/GITHUB-22witchadjamila-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="http://www.linkedin.com/in/witcha-francisco-0b1902352">
+    <img src="https://img.shields.io/badge/LINKEDIN-Witcha%20Francisco-C084FC?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:222894822@mycput.ac.za">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-A855F7?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-## 📦 Modules & Learning Development
+<p>
+  <code>🇦🇴 ANGOLA</code>
+  <code>🇿🇦 CAPE TOWN</code>
+  <code>🎓 CPUT</code>
+  <code>💻 APPLICATION DEVELOPMENT</code>
+</p>
 
-The following modules have contributed significantly to my growth this year:
-
-| Module | Learning Contribution |
-|--------|----------------------|
-| **ADP3 – Application Development Practice 3** | Strengthened my Java programming, problem-solving, and system design skills |
-| **ADT – Application Development Theory** | Developed my understanding of software architecture and design principles |
-| **Project Management** | Learned how to plan, structure, and manage development processes |
-| **Information Systems** | Gained knowledge in database design, normalization, and data management |
-| **IoT – Internet of Things** | Introduced me to connected systems and real-world technology applications |
-
----
-
-## 📁 Evidence of Learning (Artefacts)
-
-### 🎬 Video Presentation
-
-This is a simple presentation video
-
-🔗 https://github.com/user-attachments/assets/a983da57-5c66-4600-a636-36bcd8e475e9
+</div>
 
 ---
 
-## 🧠 Reflection on My Learning
+<div align="center">
 
-My journey in technology began in **Grade 10 in Angola**, where I was first introduced to programming through C and C#. At that stage, technology felt challenging and unfamiliar, but I chose to pursue it despite that fear.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=180&section=header&text=BUILD.%20LEARN.%20IMPACT.&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-During my diploma at CPUT, my mindset shifted significantly.
+</div>
 
-**The most important transformation has been:**
-> Moving from writing code that simply works → to designing structured, scalable, and maintainable solutions.
+# `01` — SYSTEM PROFILE
 
-### Key Areas of Growth:
+<table>
+<tr>
+<td width="50%">
 
-- **Object-Oriented Programming (OOP):**  
-  I learned how to design systems using classes, relationships, and structured logic instead of writing isolated code.
+### 👩🏾‍💻 Developer
 
-- **Problem-Solving & Computational Thinking:**  
-  I now approach problems step-by-step, analysing requirements before implementing solutions.
+**Witcha Francisco**
 
-- **Database Design:**  
-  I developed an understanding of how data should be structured, stored, and optimized using normalization principles.
+Final-year **Diploma in ICT — Application Development** student at the **Cape Peninsula University of Technology (CPUT)**.
 
-- **Communication & Leadership:**  
-  Through both academic work and my role in church, I learned how to explain ideas clearly and work effectively with others.
+Currently focused on becoming a professional software engineer through practical development, backend engineering and continuous learning.
 
----
+</td>
 
-## 📚 Reflection on Experience
+<td width="50%">
 
-### 🏢 IT Technician Intern — Luanda, Angola
+### ⚡ Current Status
 
-During my internship, I gained practical exposure to real-world technical problems.
+```text
+STATUS      → Open to WIL Opportunities
+LOCATION    → Cape Town, South Africa
+EDUCATION   → Diploma in ICT
+SPECIALITY  → Application Development
+INTERESTS   → Backend • AI • Software
+GOAL        → Software Engineer
+```
 
-**What I learned:**
-- How to troubleshoot systems under real constraints  
-- How to communicate with users who are not technically experienced  
-- How to approach problems logically and efficiently  
-
-**Impact on my development:**
-This experience helped me understand that technology is not just about systems — it is about solving real human problems.
-
----
-
-## 🙏 Volunteer Experience
-
-### 🎵 Youth Leader — Church Ministry
-
-- Led and organized choir activities  
-- Mentored and supported young members  
-- Developed leadership, responsibility, and communication skills  
-
-**Reflection:**  
-This role strengthened my confidence and ability to lead, which directly supports my ability to work in teams within a professional environment.
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔗 Connection — Integrating My Learning
+# `02` — DEVELOPER STACK
 
-My academic modules, practical experience, and personal development are strongly connected.
+### Languages
 
-- The programming skills gained in **ADP3** support my ability to build structured applications  
-- Knowledge from **Information Systems** allows me to design efficient databases  
-- **Project Management** helps me understand how to plan and execute development tasks  
-- The internship experience in 2021 connects theory with real-world application  
-- My leadership experience strengthens my teamwork and communication skills  
+<p>
+<img src="https://skillicons.dev/icons?i=java,javascript,python,html,css,php" />
+</p>
 
-Together, these experiences are preparing me for a **WIL internship**, where I can apply my knowledge in a professional environment and continue to grow.
+### Frameworks & Development
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=spring,react,nextjs,nodejs,express,tailwind" />
+</p>
 
-## 🚀 Future Vision
+### Databases, Tools & Environment
 
-My long-term goal is to grow as a software developer and eventually build my own company.
-
-I aim to use my journey to:
-- Teach and mentor young women in technology  
-- Show that technology is accessible to everyone  
-- Create opportunities for others through innovation  
-
----
-
-## 📫 Contact
-
-| | |
-|--|--|
-| 📍 Location | Cape Town, South Africa |
-| 📧 Email | [222894822@mycput.ac.za](mailto:222894822@mycput.ac.za) |
-| 💼 LinkedIn | [witcha-francisco](http://www.linkedin.com/in/witcha-francisco-0b1902352) |
-| 🐙 GitHub | [@22witchadjamila](https://github.com/22witchadjamila) |
-
----
-
-<p align="center">
-  <b>I Learn to Teach. I Teach to Impact. 🚀</b>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,netbeans,maven" />
 </p>
 
 ---
 
-## ✨ Last Updated
+# `03` — GITHUB ANALYTICS
 
-March 2026
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=22witchadjamila&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF&rank_icon=github&include_all_commits=true" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=22witchadjamila&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=FFFFFF&langs_count=8" width="41%"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=22witchadjamila&hide_border=true&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=C084FC&sideLabels=FFFFFF&dates=777777" width="65%"/>
+
+</div>
+
+---
+
+# `04` — CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=22witchadjamila&bg_color=0D1117&color=C084FC&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=Witcha%27s%20Contribution%20Activity" width="100%"/>
+
+</div>
+
+---
+
+# `05` — PRIMARY PROJECTS
+
+<table>
+<tr>
+
+<td width="33%" valign="top">
+
+## 🏠 Student Accommodation
+
+A student accommodation management application designed around real-world student housing requirements.
+
+**Focus**
+
+`Java`
+`MySQL`
+`Authentication`
+`Role Management`
+`Roommate Matching`
+`Database Design`
+
+</td>
+
+<td width="33%" valign="top">
+
+## 🌍 NavigSA
+
+A platform concept designed to help international students navigate important processes in South Africa.
+
+**Focus**
+
+`Web Development`
+`SAQA`
+`Visa Information`
+`Student Resources`
+`Database Design`
+`UI / UX`
+
+</td>
+
+<td width="33%" valign="top">
+
+## ☕ Witcha Coffee
+
+A modern web experience created for a coffee business concept.
+
+**Focus**
+
+`HTML`
+`CSS`
+`JavaScript`
+`Responsive Design`
+`UI / UX`
+
+</td>
+
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/22witchadjamila?tab=repositories">
+
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+</div>
+
+---
+
+# `06` — WHAT I BUILD
+
+```text
+╭──────────────────────────────────────────────────────────────╮
+│                                                              │
+│   🖥  APPLICATIONS                                           │
+│      Desktop & web applications                              │
+│                                                              │
+│   ⚙️  BACKEND                                                │
+│      APIs • Business Logic • Server-side Development         │
+│                                                              │
+│   🗄  DATABASE SYSTEMS                                       │
+│      MySQL • Database Design • Normalization                 │
+│                                                              │
+│   🔐  APPLICATION SECURITY                                   │
+│      Authentication • Authorization • User Roles             │
+│                                                              │
+│   🎨  FRONTEND                                                │
+│      Responsive Interfaces • UI / UX                          │
+│                                                              │
+│   🤖  ARTIFICIAL INTELLIGENCE                                │
+│      AI Tools • Generative AI • AI-assisted Development      │
+│                                                              │
+╰──────────────────────────────────────────────────────────────╯
+```
+
+---
+
+# `07` — EDUCATION
+
+### 🎓 Cape Peninsula University of Technology
+
+**Diploma in ICT — Application Development**
+
+`Final Year`
+
+Areas of development:
+
+| Area                  | Focus                                            |
+| --------------------- | ------------------------------------------------ |
+| `ADP3`                | Application Development • Java • Problem Solving |
+| `ADT`                 | Software Architecture • Design Principles        |
+| `Information Systems` | Database Design • Normalization                  |
+| `Project Management`  | Planning • Development Processes                 |
+| `IoT`                 | Connected Systems • Technology Applications      |
+
+---
+
+# `08` — FROM CODE TO ENGINEERING
+
+My journey in technology started in **Grade 10 in Angola**, where I was introduced to programming through **C and C#**.
+
+At the beginning, programming felt difficult and unfamiliar.
+
+But continuing to learn changed the way I think.
+
+### My biggest transformation:
+
+```text
+BEFORE
+
+"I need to write code that works."
+
+                ↓
+
+TODAY
+
+"I need to understand the problem,
+design the solution,
+and build something maintainable."
+```
+
+Through my studies and projects, I have developed stronger foundations in:
+
+* Object-Oriented Programming
+* Computational Thinking
+* Software Design
+* Database Architecture
+* Problem Solving
+* Application Development
+* Team Collaboration
+* Technical Communication
+
+---
+
+# `09` — EXPERIENCE
+
+### 🖥️ IT Technician Intern
+
+**Luanda, Angola**
+
+My internship gave me practical exposure to technical problems outside the classroom.
+
+I learned how to:
+
+`Troubleshoot systems`
+
+`Support users`
+
+`Analyse technical problems`
+
+`Communicate with non-technical users`
+
+`Work under real-world constraints`
+
+### Key lesson
+
+> **Technology is not only about building systems.
+> It is about solving problems for people.**
+
+---
+
+# `10` — LEADERSHIP
+
+Beyond software development, I have developed leadership and communication skills through youth and choir leadership.
+
+These experiences strengthened my ability to:
+
+* Lead teams
+* Communicate clearly
+* Organize activities
+* Take responsibility
+* Mentor others
+* Work collaboratively
+
+I bring those skills into software development because great products are built by **people working together**, not by code alone.
+
+---
+
+# `11` — AI × SOFTWARE
+
+Artificial Intelligence has become one of the areas I am most interested in exploring.
+
+I am currently learning about:
+
+```text
+Artificial Intelligence
+        ↓
+Machine Learning
+        ↓
+Generative AI
+        ↓
+AI-Assisted Development
+        ↓
+Automation
+        ↓
+AI Applications
+```
+
+My goal isn't simply to **use AI tools**.
+
+### I want to understand how they work.
+
+And eventually use that knowledge to help other people understand technology too.
+
+---
+
+# `12` — THE BIGGER VISION
+
+I want to become more than a software developer.
+
+I want to become a **builder, educator and problem solver**.
+
+My long-term vision is to use technology and education to help more young women — especially African women — see themselves as capable participants in the technology industry.
+
+### My philosophy:
+
+<div align="center">
+
+# `LEARN → BUILD → TEACH → IMPACT`
+
+</div>
+
+---
+
+# `13` — CURRENTLY BUILDING
+
+```diff
++ Completing my Diploma in Application Development
++ Building software projects
++ Strengthening backend development
++ Improving Java & database skills
++ Exploring Artificial Intelligence
++ Learning modern development tools
++ Building my professional portfolio
++ Looking for WIL / Software Development opportunities
+```
+
+---
+
+# `14` — CONNECT
+
+<div align="center">
+
+### Interested in technology, software or AI?
+
+Let's connect.
+
+<br>
+
+<a href="http://www.linkedin.com/in/witcha-francisco-0b1902352">
+<img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:222894822@mycput.ac.za">
+<img src="https://img.shields.io/badge/EMAIL-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/22witchadjamila">
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=22witchadjamila&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+<br><br>
+
+### 👩🏾‍💻 I Learn to Build.
+
+### 🤖 I Build to Solve.
+
+### 🌍 I Solve to Impact.
+
+<br>
+
+<sub>Witcha Francisco • 2026</sub>
+
+</div>
